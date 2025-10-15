@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚡ M.Aytekin - Dijital Profil 🚀</title> 
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    
+    <div id="splash-screen">
+        <div class="splash-content">
+            <h1 class="splash-text">Tıkla ve Başla</h1>
+            <p class="splash-sub-text">(Herhangi bir yere tıkla)</p>
+        </div>
+    </div>
+    
+    <video muted loop id="background-video">
+        <source src="arka_plan_video.mp4" type="video/mp4">
+        Tarayıcınız video etiketini desteklemiyor.
+    </video>
+    
+    <div class="grid-overlay"></div> 
+
+    <div class="profile-container">
+        
+        <div class="main-video-avatar">
+            <video width="100%" height="100%" muted loop> 
+                <source src="video.mp4" type="video/mp4">
+                Tarayıcınız video etiketini desteklemiyor.
+            </video>
+        </div>
+
+        <h1>M.Aytekin</h1>
+        
+        <p>Yazılım | Web Tasarımı | Oyuncu</p>
+        
+        <button id="music-toggle" class="neon-button">🔇 Müzik: Kapalı</button> 
+        <br>
+
+        <ul class="badge-icons">
+            <li><a href="https://discordapp.com/users/tr_aytekin" target="_blank">
+                <img src="discord_icon.png" alt="Discord" class="link-icon">
+            </a></li> 
+
+            <li><a href="https://steamcommunity.com/profiles/76561199172430315/" target="_blank">
+                <img src="steam_icon.png" alt="Steam" class="link-icon">
+            </a></li>
+            
+            <li><a href="https://open.spotify.com/user/31wnjebmw5zawqthwaz3bnqs2mim?si=450a708d99084f0b" target="_blank">
+                <img src="spotify_icon.png" alt="Spotify" class="link-icon">
+            </a></li>
+        </ul>
+
+        <div class="status-area">
+            👁 Profil Görüntüleme: 231
+        </div>
+    </div>
+    
+    <script defer src="script.js"></script>
+
+</body>
+</html>
